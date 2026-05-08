@@ -19,7 +19,7 @@ export function Navbar() {
           <div className="w-10 h-10 bg-primary/10 rounded-xl flex items-center justify-center group-hover:bg-primary/20 transition-colors">
             <Leaf className="text-primary w-6 h-6" />
           </div>
-          <span className="font-headline text-xl font-bold text-primary tracking-tight">HarvestChain<span className="text-accent">Pro</span></span>
+          <span className="font-headline text-xl font-bold text-primary tracking-tight">Tyro<span className="text-accent">Pro</span></span>
         </Link>
 
         <div className="flex items-center gap-4">

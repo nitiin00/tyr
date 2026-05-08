@@ -13,7 +13,7 @@ export default function Home() {
         <div className="container mx-auto px-4 h-16 flex items-center justify-between">
           <div className="flex items-center gap-2">
             <ShieldCheck className="text-primary w-8 h-8" />
-            <span className="font-headline text-2xl font-bold text-primary">HarvestChain Pro</span>
+            <span className="font-headline text-2xl font-bold text-primary">Tyro</span>
           </div>
           <div className="flex items-center gap-4">
             <Link href="/login">
@@ -90,10 +90,10 @@ export default function Home() {
         <div className="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-8">
           <div className="flex items-center gap-2">
             <ShieldCheck className="text-primary w-6 h-6" />
-            <span className="font-headline text-xl font-bold">HarvestChain Pro</span>
+            <span className="font-headline text-xl font-bold">Tyro</span>
           </div>
           <div className="text-muted-foreground text-sm font-body">
-            © 2025 SIH-25045 Prototype. Built for Supply Chain Transparency.
+            © 2025 Tyro Prototype. Built for Supply Chain Transparency.
           </div>
         </div>
       </footer>

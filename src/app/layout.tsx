@@ -3,7 +3,7 @@ import type {Metadata} from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'HarvestChain Pro | Blockchain Supply Chain',
+  title: 'Tyro | Blockchain Supply Chain',
   description: 'Immutable agricultural supply chain transparency powered by blockchain technology.',
 };
 

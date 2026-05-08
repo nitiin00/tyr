@@ -42,7 +42,7 @@ export default function TraceabilityPage() {
     <div className="container mx-auto px-4 py-8 max-w-4xl space-y-8">
       <div className="text-center space-y-2">
         <Badge className="bg-primary/20 text-primary border-none text-sm mb-4">
-          Verified by HarvestChain Pro
+          Verified by Tyro Pro
         </Badge>
         <h1 className="font-headline text-4xl font-bold tracking-tight">Product Journey: {batch.cropName}</h1>
         <p className="text-muted-foreground">Batch ID: <span className="font-mono">{batch.id}</span></p>
