@@ -1,0 +1,23 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-farm",
+      "description": "Lush green agricultural fields",
+      "imageUrl": "https://picsum.photos/seed/harvest1/1200/600",
+      "imageHint": "green farm"
+    },
+    {
+      "id": "grain-processing",
+      "description": "Modern grain processing facility",
+      "imageUrl": "https://picsum.photos/seed/process1/800/600",
+      "imageHint": "factory processing"
+    },
+    {
+      "id": "logistics-truck",
+      "description": "Delivery truck on a highway",
+      "imageUrl": "https://picsum.photos/seed/truck1/800/600",
+      "imageHint": "delivery truck"
+    }
+  ]
+}
